@@ -3,6 +3,7 @@
 [![Build](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/build.yml/badge.svg?event=push)](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/build.yml)
 [![Publish](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/publish.yml/badge.svg)](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/publish.yml)
 [![Release](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/release.yml/badge.svg)](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/release.yml)
+[![Spellcheck](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/Tayne78/ustp-cicd-ws2026/actions/workflows/spellcheck.yml)
 
 A polished, browser-playable Tetris game built with TypeScript. Stack pieces, clear lines, and see how long you can keep the board alive.
 

@@ -1,0 +1,6 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": ["vscode", "Tetris"],
+  "ignorePaths": ["node_modules", "dist"]
+}
